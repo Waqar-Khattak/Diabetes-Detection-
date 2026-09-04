@@ -1,6 +1,6 @@
 # Disease Prediction with Neural Networks
 
-A machine learning project that predicts disease outcomes using a neural network trained on the Indian Diabetes Dataset.
+A Deep learning project that predicts disease outcomes using a neural network trained on the Indian Diabetes Dataset. It includes data preprocessing, TensorFlow/Keras neural network training, and evaluation with accuracy, precision, recall, F1-score, confusion matrix, and ROC-AUC.
 
 ## Overview
 
@@ -54,6 +54,10 @@ The notebook generates:
 
 The Indian Diabetes Dataset is sourced from https://raw.githubusercontent.com/plotly/datasets/master/diabetes.csv
 
+##Author
+Waqar Ahmad
+
 ## License
 
 This project is open source and available under the MIT License.
+
